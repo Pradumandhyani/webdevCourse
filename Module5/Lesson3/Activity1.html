@@ -21,14 +21,14 @@ document.getElementById("result").innerHTML = points;
 
 function ascending() {
     points.sort(function(c, d) {
-        return d-c;
+        return c-d;
     });
     document.getElementById("result").innerHTML = points;
 }
 
 function descending() {
     points.sort(function(b, a) {
-        return b - a;
+        return a-b;
     });
     document.getElementById("result").innerHTML = points;
 }

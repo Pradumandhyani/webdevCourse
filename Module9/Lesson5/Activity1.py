@@ -13,7 +13,7 @@ window.geometry('400x420')
 # PART 2 - Add a title label and display an image
 title = Label(window, text='My Photo Album', fg='white', bg='purple', width=40)
 title.pack(pady=10)
-img_file = Image.open('img.jfif')
+img_file = Image.open('plantimage.png')
 img_file = img_file.resize((300, 180))
 photo = ImageTk.PhotoImage(img_file)
 pic = Label(window, image=photo)

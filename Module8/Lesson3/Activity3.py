@@ -3,7 +3,6 @@ class Parrot:
     # class attribute
     species = "bird"
 
-    # instance attribute
     def __init__(self, name, age):
         self.name = name
         self.age = age
@@ -16,6 +15,7 @@ woo = Parrot("Woo", 15)
 
 print("Blu is a {}".format(blu.species))
 print("Woo is also a {}".format(woo.species))
+print(f"woo is a {woo.species}")
 
 # access the instance attributes
 print("{} is {} years old".format( blu.name, blu.age))

@@ -26,9 +26,9 @@ biryani = ("Chicken Biryani", "Indian", 45, "Hard")
 # STEP 4 - Create sets for ingredients (no duplicates allowed)
 pasta_ingredients = {"tomato", "garlic", "olive oil", "chilli", "pasta", "garlic"}
 biryani_ingredients = {"rice", "chicken", "garlic", "onion", "tomato", "spices","rice"}
-# print("\nPasta ingredients:", pasta_ingredients)
-# print("Biryani ingredients:", biryani_ingredients)
-# print("Total pasta ingredients:", len(pasta_ingredients))
+print("\nPasta ingredients:", pasta_ingredients)
+print("Biryani ingredients:", biryani_ingredients)
+print("Total pasta ingredients:", len(pasta_ingredients))
 
 # STEP 5 - Modify the set
 # pasta_ingredients.add("parmesan")

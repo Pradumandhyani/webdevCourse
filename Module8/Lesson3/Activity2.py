@@ -12,3 +12,6 @@ class student:
 ob = student()
 ob.introduction()
 ob.details()
+
+abc=student()
+abc.details()
