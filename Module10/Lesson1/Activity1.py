@@ -7,10 +7,27 @@
 # In a game: Round 1 = 1 point, Round 2 = 2 points, ... Round n = n points.
 # We will solve "find the total" THREE ways and count the steps each one takes.
 
-n = 4
+n = 5
 print("=== Counting Game Points (n =", n, "rounds) ===")
 print()
 
+sum=0
+for i in range(1,n):
+    for j in range(1,n):
+        print(j)
+
+# n=5
+# i=1 j=1,j=2,j=3,j=4  steps=5
+# i=2 j=1,j=2,         steps=5
+
+
+# total steps=5+5+5+5+5=25
+
+
+
+# tc=3
+# O(n)
+print(sum)
 
 # ── PART 2: Formula way — always 1 step ──────────────────────────────────────
 # Algorithm  : Use the shortcut formula to get the answer instantly
@@ -44,6 +61,7 @@ print("Loop way    : total =", total, "| steps =", steps)
 
 total = 0
 steps = 0
+
 for round_num in range(1, n + 1):
     for point in range(1, round_num + 1):
         total += 1

@@ -28,6 +28,7 @@ class Football:
     def info(self):                 # same name, different output
         print(f"Football — Player: {self.__player}, Score: {self.__score}")
 
+
     def play(self):                 # same name, different behaviour
         print(f"{self.__player} scores a goal!")
 
@@ -42,23 +43,29 @@ class Football:
             print("Score cannot be negative.")
 
 
+# two types of polymorphism
+# 1 overloading=>when we have same function name but different parameters in same class
+# 2 overridding=> when we have same function name and same parameters in diffrent class 
+
+
 # Create objects
 cricket  = Cricket("Rohit",  85)
 football = Football("Arjun", 2)
 
 # Polymorphism — same method, different behaviour
-print("=== Sports Scoreboard ===\n")
+# print("=== Sports Scoreboard ===\n")
 for sport in (cricket, football):
     sport.info()
     sport.play()
     print()
 
-# Encapsulation — direct change does NOT work
+# # Encapsulation — direct change does NOT work
 print("--- Direct change attempt ---")
 cricket.__score = 999
+
 print(f"get_score() still shows: {cricket.get_score()}")
 
-# Setter — the only safe way to update
+# # Setter — the only safe way to update
 print("\n--- Updating scores ---")
 cricket.set_score(100)
 football.set_score(3)

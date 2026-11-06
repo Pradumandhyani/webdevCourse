@@ -49,8 +49,7 @@ class Lion(Animal):
         super().__init__(name, habitat)
         self.pride = pride
 
-    def speak(self):
-        print(f"{self.name} (Pride: {self.pride}) says: ROARRR!")
+    
 
 
 # ── CREATE OBJECTS & RUN THE SHOW ─────────────────────────────────────────────
@@ -58,8 +57,10 @@ dog    = Dog("Bruno",  "Home",      "Labrador")
 parrot = Parrot("Polly",  "Jungle",    "Squawk")
 lion   = Lion("Simba",  "Savannah",  "Pride Rock")
 
-print("=== Animal Sound Show ===\n")
-for animal in [dog, parrot, lion]:
-    animal.display()
-    animal.speak()
-    print()
+dog.display()
+
+# print("=== Animal Sound Show ===\n")
+# for animal in [dog, parrot, lion]:
+#     animal.display()
+#     animal.speak()
+#     print()
