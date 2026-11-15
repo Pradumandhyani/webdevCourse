@@ -9,6 +9,7 @@ file = open("bucket-list.txt", "w")
 file.write("1. Visit the Eiffel Tower\n")
 file.write("2. Learn to play the guitar\n")
 file.write("3. Code my own game\n")
+file.write("4. hi i am a codingal student")
 file.close()                            # always close after writing
 print("Bucket list saved to bucket-list.txt!")
 
@@ -23,29 +24,29 @@ print(content)
 file.close()
 
 
-# # ── PART 3: Count the items ───────────────────────────────────────────────────
-# # readlines() returns a list — one item per line.
-# # len() counts how many lines (items) are in the file.
-# file = open("bucket-list.txt", "r")
-# lines = file.readlines()
-# print("lines: ",lines)
-# print(f"You have {len(lines)} items on your bucket list.")
-# file.close()
+# ── PART 3: Count the items ───────────────────────────────────────────────────
+# readlines() returns a list — one item per line.
+# len() counts how many lines (items) are in the file.
+file = open("bucket-list.txt", "r")
+lines = file.readlines()
+print("lines: ",lines)
+print(f"You have {len(lines)} items on your bucket list.")
+file.close()
 
 
-# # ── PART 4: Add more items — append mode ─────────────────────────────────────
+# ── PART 4: Add more items — append mode ─────────────────────────────────────
 # 'a' mode opens the file and moves to the END.
 # write() now adds new content AFTER the existing content — nothing is deleted.
-# file = open("bucket-list.txt", "a")
-# file.write("4. Travel to Japan\n")
-# file.write("5. Run a 5K marathon\n")
-# file.close()
-# print("\n2 more items added!")
+file = open("bucket-list.txt", "a")
+file.write("4. Travel to Japan\n")
+file.write("5. Run a 5K marathon\n")
+file.close()
+print("\n2 more items added!")
 
 
 # ── PART 5: Read the updated file ────────────────────────────────────────────
 # Open in 'r' mode again to confirm the new items are saved.
-file = open("bucket-list.txt", "r")
-print("\n=== Updated Bucket List ===")
-print(file.read())
-file.close()
+# file = open("bucket-list.txt", "r")
+# print("\n=== Updated Bucket List ===")
+# print(file.read())
+# file.close()

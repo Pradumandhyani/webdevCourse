@@ -10,43 +10,49 @@
 names  = ["Aarav", "Priya", "Dev", "Meera", "Kabir"]
 scores = [90,      75,      88,    62,       95]
 n = len(scores)
-print("=== Score Tracker (n =", n, "players) ===")
-for i in range(n):
-    print(i + 1, ". ", names[i], " : ", scores[i], sep="")
-print()
+
+# for i in range(0,5):
+#     print(names[i])
+#     print(scores[i])
 
 
-# ── PART 2: Theta(1) — direct index access ────────────────────────────────────
-# Get the score at position 0: always exactly 1 step.
-# Best case = worst case = exactly 1. That is Theta(1) — a tight bound.
-# The cost never changes no matter how many players there are.
-
-steps = 1
-print("Score at index 0 :", scores[0], "| steps =", steps, "| Theta(1) - tight bound")
-print()
+# print("=== Score Tracker (n =", n, "players) ===")
+# for i in range(n):
+#     print(i + 1, ". ", names[i], " : ", scores[i], sep="")
+# print()
 
 
-# ── PART 3: O(n) — linear search, best and worst case ────────────────────────
-# Search for a name by scanning from the very start.
-# Omega(1) best case  : name is at position 0, found in 1 step.
-# O(n)    worst case  : name is at position n-1, found after n steps.
+# # ── PART 2: Theta(1) — direct index access ────────────────────────────────────
+# # Get the score at position 0: always exactly 1 step.
+# # Best case = worst case = exactly 1. That is Theta(1) — a tight bound.
+# # The cost never changes no matter how many players there are.
 
-target = "Aarav"
-steps = 0
-for name in names:
-    steps += 1
-    if name == target:
-        break
-print("Search for", target, "| steps =", steps, "| Omega(1) - best case lower bound")
+# steps = 1
+# print("Score at index 0 :", scores[0], "| steps =", steps, "| Theta(1) - tight bound")
+# print()
 
-target = "Kabir"
-steps = 0
-for name in names:
-    steps += 1
-    if name == target:
-        break
-print("Search for", target, "| steps =", steps, "| O(n) =", n, "- worst case upper bound")
-print()
+
+# # ── PART 3: O(n) — linear search, best and worst case ────────────────────────
+# # Search for a name by scanning from the very start.
+# # Omega(1) best case  : name is at position 0, found in 1 step.
+# # O(n)    worst case  : name is at position n-1, found after n steps.
+
+# target = "Aarav"
+# steps = 0
+# for name in names:
+#     steps += 1
+#     if name == target:
+#         break
+# print("Search for", target, "| steps =", steps, "| Omega(1) - best case lower bound")
+
+# target = "Kabir"
+# steps = 0
+# for name in names:
+#     steps += 1
+#     if name == target:
+#         break
+# print("Search for", target, "| steps =", steps, "| O(n) =", n, "- worst case upper bound")
+# print()
 
 
 # ── PART 4: O(n^2) — find all pairs with a score sum of 150 ──────────────────
@@ -54,9 +60,9 @@ print()
 # Asymptotic analysis: actual steps = n*(n-1)/2.
 # Dominant term after dropping constants -> n^2. Big-O is O(n^2).
 
-steps = 0
-target_sum = 150
-print("Pairs with total score =", target_sum, ":")
+# steps = 0
+# target_sum = 150
+# print("Pairs with total score =", target_sum, ":")
 for i in range(n):
     for j in range(i + 1, n):
         steps += 1

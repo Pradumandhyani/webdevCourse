@@ -52,23 +52,26 @@ class Football:
 cricket  = Cricket("Rohit",  85)
 football = Football("Arjun", 2)
 
-# Polymorphism — same method, different behaviour
-# print("=== Sports Scoreboard ===\n")
+cricket.set_score(10000)
+
+print(cricket.get_score())
+# # Polymorphism — same method, different behaviour
+# # print("=== Sports Scoreboard ===\n")
 for sport in (cricket, football):
     sport.info()
     sport.play()
     print()
 
-# # Encapsulation — direct change does NOT work
-print("--- Direct change attempt ---")
-cricket.__score = 999
+# # # Encapsulation — direct change does NOT work
+# print("--- Direct change attempt ---")
+# cricket.__score = 999
 
-print(f"get_score() still shows: {cricket.get_score()}")
+# print(f"get_score() still shows: {cricket.get_score()}")
 
-# # Setter — the only safe way to update
-print("\n--- Updating scores ---")
-cricket.set_score(100)
-football.set_score(3)
+# # # Setter — the only safe way to update
+# print("\n--- Updating scores ---")
+# cricket.set_score(100)
+# football.set_score(3)
 
 
 # overloading-> when we have multiple methods with the same name but different parameters, 
