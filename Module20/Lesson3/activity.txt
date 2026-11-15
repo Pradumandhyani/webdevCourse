@@ -1,0 +1,206 @@
+Topics introduced
+ 
+
+General terms in a neural network
+How does a neuron work
+Forward Propagation
+Activation Functions
+Topic in detail
+General terms of a neural network
+ 
+
+Let’s get familiar with the general terminology of a neural network.
+
+
+
+ 
+
+Weights - weights signify how important we think a value is for a neuron. The weight shows the importance of a particular input.
+Bias - It is a parameter in the Neural Network that is used to change the output and the weighted sum of the neuron's inputs.
+Activation Functions - an activation function tells the neuron, "hey, this data can be passed or not be passed," depending on the value given and the type of activation function being applied.
+How does a Neural Network work?
+The basic working of a neural network is like a feedback system. You have data you feed to your machine, check the feedback, and then readjust your system to get desired results.
+
+ 
+
+Similarly, the training values of neural networks are compared to the real values from the data in the table we provided. Then, when it runs through the network and obtains a response, it compares it to the real value and then adjusts the parameters to get even closer to the true answer the following time.
+
+ 
+
+The process of calculating the output based on the input values is known as forward propagation.
+The process of adjusting weights to decrease the error value is known as backward propagation.
+ 
+
+
+
+
+
+Forward Propagation
+
+The input X provides the initial information that propagates to the hidden units at each layer and finally produces the output.
+
+
+
+
+
+Activation Functions -
+An activation function tells the neuron, "hey, this data can be passed or not be passed," depending on the value given and the type of activation function being applied.
+Activation functions determine the output of a deep learning model, its accuracy, and the computational efficiency of training a model.
+Activation functions also significantly affect the neural network's ability to converge and the convergence speed, or in some cases, activation functions might prevent neural networks from converging in the first place.
+ 
+
+Commonly used Activation Functions -
+
+
+
+ 
+
+You can decide which type of activation function, depending on the type of problem you’re dealing with and the types of layer.
+ 
+
+For Classification
+
+Hidden Layer
+
+ReLU 
+
+Sigmoid
+
+Output Layer
+
+Sigmoid
+
+For Regression
+
+Hidden Layer
+
+ReLU
+
+Output Layer
+
+ReLU
+
+ 
+
+Activity 1
+Title
+Forward Propagation
+Short description:
+Have a look at this image given below. Now consider the following values and then calculate the value of the Output Layer using forward propagation. Consider that this is a Classification problem, and use the activation function accordingly. Here are the values mentioned - X1 = 20 X2 = 30 X3 = 12 W1 = W2 = 0.6 W3 = 0.3 W4 = 0.7 Submit the link of a google document that will consist of an image of all the calculations done for getting the final output.
+Link
+Forward Propagation
+Activity screenshots
+
+
+Activity 2
+Title
+Try Different Activation functions
+Short description:
+Open the link to the page given below. Consider you have been given a dataset - Pima Indians onset of diabetes dataset. This has patient medical record data for Pima Indians and whether they had an onset of diabetes of five years. It is a binary class classification problem (onset of diabetes as one or not as 0). This dataset consists of 3 features/columns, including diabetes onset. Now, set the training to testing ratio to 80%. Now add two hidden layers with 4 and 6 neurons respectively and create a google document to enter values of testing loss for the following entries - 1) Sigmoid activation function 2) Tanh activation function
+Link
+Try Different Activation functions
+Activity screenshots
+
+
+Outcome
+
+Learning Outcomes of Working of a Neural Network:
+
+• Understood general terms in a neural network: weights, bias, activation functions
+• Learned how a neuron works and the processes of forward and backward propagation
+• Explored the role of activation functions and their impact on model performance
+• Identified commonly used activation functions for classification and regression problems
+• Calculated output values using forward propagation and applied different activation functions
+
+Agenda
+Reference video links(which can be used for reference)
+Working of a Neural Network Reference Video 1: Watch now!
+Working of a Neural Network Reference Video 2: Watch now!
+ 
+
+Thumb Rule: Go through the teacher agenda away before starting the class 
+Always appreciate and motivate the students during the session
+Keep the sessions interactive and try to keep the student engaged
+Make sure the student understands the logic and importance of every step during the activity
+Concepts to be taught:
+General terms in a neural network
+How does a neuron work
+Forward Propagation
+Activation Functions
+Start the class with a basic introduction.
+Before ending, discuss the after-class project with the student.
+End the class with the sample questions -
+Did you enjoy the class?
+Do you have any questions?
+Are you excited about the next lesson?            
+Assignment: Forward Propagation
+Perform the forward propagation for the given neural network and find the output.
+
+Open project link
+→
+Goal
+ 
+
+This activity aims to help you understand the process of forward propagation and the use of activation functions better.
+
+ 
+
+Story
+ 
+
+Have a look at this image given below. Now consider the following values and then calculate the value of the Output Layer using forward propagation. Consider that this is a Regression problem, and use the activation function accordingly. Here are the values mentioned -
+
+a = 20
+
+b = 30
+
+c=15
+
+W1 = W3 = 0.6
+
+W2 = W4 = 0.3
+
+
+
+Submit the link of a google document that will consist of an image of all the calculations done for getting the final output.
+
+ 
+
+Getting started
+
+When you open a new notebook, you can click on + Code and start writing your code here. Make sure you upload the file you have to work on (link mentioned above).
+
+ 
+
+Procedure
+Go to Google Colab
+Click on NEW NOTEBOOK
+
+
+A new notebook will open. Rename your notebook (always try to provide the name related to the project only).
+ 
+
+
+
+You can start writing your code here.  
+Instructions
+ 
+
+Take your parent’s help wherever necessary.
+Before you start writing your code, make sure that you create a proper flow in which you work on the given project.
+Let your creativity unleash for making your project more interactive.
+Note down the doubts that you might have faced during the project.
+Close any pop-up/dialogue window that appears during the project.
+How to submit?
+ 
+
+After completing, click on the Share button in the top right corner.
+
+
+
+ 
+
+A window will pop up. Change the Get link option settings to anyone with the link. Then click on the copy button to copy the link.
+
+
+Paste this link on the student dashboard—Press Ctrl+V for Windows and Command + V in Mac.

@@ -1,0 +1,246 @@
+Topics introduced
+ 
+SEE THIS IN DASHBOARD
+
+
+Introduction to Artificial Neural Network
+What are neurons
+How does a human brain work?
+The architecture of a Neural Network
+Topic in detail
+Introduction to Artificial Neural Network
+Neural Networks are a type of computational learning system that employs a network of functions to comprehend and translate a data input in one form into the desired output in another. 
+
+ 
+
+The general human biology and the way neurons in the human brain work together to understand inputs from human senses inspired the artificial neural network concept.
+
+ 
+
+In simple terms, Neural Networks are a set of algorithms that attempt to recognize patterns, correlations, and information from data using a process inspired by and similar to that of the human brain/biology.
+
+
+
+What are neurons?
+ 
+
+Nerve cells receive and send information in the human brain (neurons). The human brain is made up of billions of neurons that create a complex network structure. An average human brain is thought to contain 86 billion neurons.
+The neurons in this dense network collaborate to ensure that the information needed to be passed on to the desired location, such as the muscle in your heart, is completed with the utmost speed and accuracy, allowing your heart to pump at a specific rate based on how much blood your body requires at any given time.
+
+
+ 
+
+Algorithms in deep learning follow a similar principle. The neural network's 'neurons' are formed artificially in a computer and connected to other similar 'neurons' in the network. The neural network is formed as a result of this.
+The artificial neuron works in the same way as a biological neuron does.
+
+
+ 
+
+How does a human brain work?
+
+ 
+
+Humans learn through examples, diagrams, and make comparisons with the information in their memory to make a decision. 
+
+ 
+
+Let's take an example of our childhood. When we started learning, our parents used to show us pictures of cats and dogs, and sometimes in real life as well. So our mind was trained in such a way that looking at certain characteristics, based on our previous learning about which one is a dog and which is a cat, we will tell what this animal in the image is called. 
+
+ 
+
+Now to make this decision, we receive input signals through the eyes; eyes are connected to the brain through nerve cells, and the information is then passed to the neurons in the brain, and then the decision is made.
+
+ 
+
+
+
+
+
+ 
+
+Artificial neural networks are designed to work exactly like the human brain.
+The brain processes information by transmitting data from one neuron to the next and forming neural pathways. These circuits dictate things like whether you have a specific memory or how your hand should move.
+The main concept is that we have data to begin with as well as the desired outputs.
+The architecture of a Neural Network 
+This is what the architecture of a neural network looks like -
+
+ 
+
+
+
+ 
+
+Now, let’s understand all the terms one by one -
+
+ 
+
+Neurons - These small circular units are known as neurons. These neurons are responsible for transmitting information from one end of the neural network to the other. 
+
+ 
+
+All the neurons in the neural network are well connected with each other. You can see in the above diagram how every neuron of one layer is connected to every neuron in the next layer.
+
+ 
+
+There are three major layers in a neural network -
+
+ 
+
+Input Layer - 
+The inputs/information from the outside world is delivered to the model to learn and develop conclusions from the input layer, also known as input nodes. The information is passed on to the next layer, the Hidden layer, using input nodes. There can be only one input layer.
+
+ 
+
+Hidden Layer -
+A hidden layer is a group of neurons that performs all of the computations on the input data. A neural network is allowed to have any number of hidden layers. A single hidden layer makes up the simplest network. 
+
+ 
+
+Output Layer -
+The model's output/conclusions are derived from all of the computations conducted in the output layer. A neural network can have only one output layer.
+
+ 
+
+How to decide the number of neurons in each layer?
+
+ 
+
+For the Input Layer, the number of neurons is equal to the number of independent features in a dataset.
+You can add any number of neurons in a hidden layer. 
+ In an output layer, the number of neurons depends on the number of outputs expected. For example - for house price prediction, the output expected is only one (i.e., expected price). In the case of object detection, where multiple labels can be the output for a particular example of a dataset, the number of neurons in the output layer will be more than one.
+ 
+
+Let’s consider this example - 
+
+Let's say we wanted to build an AI that could predict how well you'd do on a test.
+
+To do this, take your prior test results (output — because that's what I'm attempting to guess) as well as some additional information to aid our learning. 
+The minutes you spent preparing for each test and the hours you slept the night before the test might be something positive.
+Basically, we’re trying to train a computer to learn or identify a correlation between your grades and (minutes spent studying + hours slept). 
+If the computer can establish a strong enough association, it will be able to predict your grades rather accurately.
+We'll use 'Minutes Studied' and 'Hours Slept' as inputs into the ANN (Artificial Neural Network) in this example because that's the data we'll use to try to predict your next test score (output). As a result, 'Points' is our output.
+ 
+
+So, in this case, the number of neurons in each layer -
+
+ 
+
+Input Layer - 2 neurons
+Hidden layer - any number of neurons
+Output Layer - 1 neuron
+ 
+
+Note - Increase in the number of hidden layers increases the accuracy. But after some time, the accuracy becomes constant or may even decrease. So, you need to try and test how many hidden layers work best for your model to predict the most accurate results.
+
+ 
+
+Activity 1
+Title
+My Neural Network
+Short description:
+Open the notebook attached to this activity, and based on the given image and problem, answer the questions regarding the neural network that you can create. Submit this updated notebook link in the submission section.
+Link
+My Neural Network
+Activity screenshots
+
+
+Activity 2
+Title
+Try Different Layers
+Short description:
+Open the link to the page given below. Consider you have been given a dataset - Pima Indians onset of diabetes dataset. It describes patient medical record data for Pima Indians and whether they had an onset of diabetes within five years. As such, it is a binary classification problem (onset of diabetes as one or not as 0). This dataset consists of a total of 3 features/columns, including diabetes onset. Now, set the training to testing ratio to 80%. Now try adding hidden layers and neurons in each hidden layer and create a google document to enter values of testing loss for the following entries - 1) 1 Hidden layer (3 neurons) 2) 2 Hidden layers (3 neurons) 3) 3 Hidden layers (3 neurons) 4) 4 Hidden layers (3 neurons) 5) 3 Hidden layers with eight neurons 6) 3 Hidden layers with six neurons
+Link
+Try Different Layers
+Activity screenshots
+
+
+Outcome
+
+Learning Outcomes of Is This a Human Brain?:
+
+• Understood the concept and function of Artificial Neural Networks
+• Learned about neurons and their role in human brain function
+• Explored how the human brain processes information and makes decisions
+• Examined the architecture of a Neural Network, including input, hidden, and output layers
+• Learned how to determine the number of neurons in each layer and their impact on model accuracy
+
+Agenda
+Reference video links(which can be used for reference)
+Is This a Human Brain? Reference Video 1: Watch now!
+Is This a Human Brain? Reference Video 2: Watch now!
+ 
+
+Thumb Rule: Go through the teacher agenda away before starting the class 
+Always appreciate and motivate the students during the session
+Keep the sessions interactive and try to keep the student engaged
+Make sure the student understands the logic and importance of every step during the activity
+Concepts to be taught:
+Introduction to Artificial Neural Network
+What are neurons
+How does a human brain work?
+The architecture of a Neural Network
+Start the class with a basic introduction.
+Before ending, discuss the after-class project with the student.
+End the class with the sample questions -
+Did you enjoy the class?
+Do you have any questions?
+Are you excited about the next lesson? 
+Assignment: My First Neural Network
+Students have to create a rough diagram of a neural network and name all the layers and other terms according to the dataset.
+
+Open project link
+→
+Goal
+ 
+
+This activity aims to help you understand the Neural Networks architecture and create a rough diagram of one on your own according to the dataset provided.
+
+ 
+
+Story
+ 
+
+Assume that you have been given a dataset that contains 12 features/columns (including target feature) and 1000 rows. This dataset contains the details of various pokemon and the target feature is whether the pokemon is legendary(1) or not(0). 
+
+Create a neural network for this dataset and answer the following questions -
+
+What type of problem is this - regression/binary-class classification/ multi-class classification?
+How many neurons should be there in the 1st layer?
+How many neurons should be there in the last layer?
+Getting started
+
+When you open a new notebook, you can click on + Code and start writing your code here. Make sure you upload the file you have to work on (link mentioned above).
+
+Procedure
+Go to Google Colab
+Click on NEW NOTEBOOK
+
+
+A new notebook will open. Rename your notebook (always try to provide the name related to the project only).
+ 
+
+
+
+You can start writing your code here.  
+Instructions
+ 
+
+Take your parent’s help wherever necessary.
+Before you start writing your code, make sure that you create a proper flow in which you work on the given project.
+Let your creativity unleash for making your project more interactive.
+Note down the doubts that you might have faced during the project.
+Close any pop-up/dialogue window that appears during the project.
+How to submit?
+ 
+
+After completing, click on the Share button in the top right corner.
+
+
+ 
+
+A window will pop up. Change the Get link option settings to anyone with the link. Then click on the copy button to copy the link.
+
+
+ 
+
+Paste this link on the student dashboard—Press Ctrl+V for Windows and Command + V in Mac.
