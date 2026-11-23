@@ -3,17 +3,19 @@
 <head>
 </head>
 <body>
-<button onclick="myfunction(5,6)">Execute JS function</button>
-
+    <input id="num1" type="number" placeholder="enter the number 1">
+    <input id="num2" type="number" placeholder="enter the number 2">
+    <br>
+<button onclick="ammar()">multiple</button><br>
+<p id="result"></p>
 <script>
-function myfunction(x, y)
-{
-    if (y=== undefined) {
-    y = 2;
-    }
-    document.write(x*y);
-}
 
+function ammar(){
+    let num1=document.getElementById("num1").value;
+    let num2=document.getElementById("num2").value;
+    let mul=num1*num2;
+    document.getElementById("result").innerHTML="The product of the numbers is "+mul;
+}
 
 </script>
 </body>

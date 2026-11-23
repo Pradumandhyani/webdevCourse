@@ -1,0 +1,113 @@
+<!-- static
+This is the default position; the element stays in its normal place.
+relative
+The element moves from its original position using top, left, right, or bottom.
+absolute
+The element is placed according to its nearest positioned parent.
+fixed
+The element stays fixed on the screen even when we scroll.
+sticky
+The element scrolls normally first, then sticks at a fixed position when it reaches that point. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positions</title>
+
+    <style>
+        .static {
+            position: static;
+            top: 50px;
+            left: 50px;
+        }
+
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 50px;
+        }
+
+        .parent {
+            position: relative;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 20px;
+            left: 150px;
+        }
+
+        .fixed {
+            position: fixed;
+            top: 50px;
+            left: 300px;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 50px;
+        }
+       
+    </style>
+</head>
+
+<body>
+
+    <h2>1. Static Position</h2>
+    <div class="static">
+        Static Position
+    </div>
+    <p>Static does not move using top or left.</p>
+
+    <h2>2. Relative Position</h2>
+    <div class="relative">
+        Relative Position
+    </div>
+    <p>Relative moves from its original position.</p>
+
+    <h2>3. Absolute Position</h2>
+    <div class="parent">
+        This is Parent
+        <div class="absolute">
+            Absolute Position
+        </div>
+    </div>
+    <p>Absolute moves according to its positioned parent.</p>
+
+    <h2>4. Fixed Position</h2>
+    <div class="fixed">
+        Fixed Position
+    </div>
+    <p>Fixed stays at the same position while scrolling.</p>
+
+    <h2>5. Sticky Position</h2>
+    <div class="sticky">
+        Sticky Position
+    </div>
+    <p>Sticky sticks to the top when scrolling.</p>
+
+    <h2>Scroll Down to Test Fixed and Sticky</h2>
+
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+    <p>Scroll down</p>
+
+</body>
+</html>

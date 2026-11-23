@@ -1,11 +1,11 @@
 # NOTES CLEANER
 # Topics: read(n) | readlines() | Loop Through File | Filter Lines | Copy Odd Lines
 
-file = open("class-notes.txt", "w")
-file.write("1. Visit the Eiffel Tower\n")
-file.write("2. Learn to play the guitar\n")
-file.write("3. Code my own game\n")
-file.close()     
+# file = open("class-notes.txt", "w")
+# file.write("1. Visit the Eiffel Tower\n")
+# file.write("2. Learn to play the guitar\n")
+# file.write("3. Code my own game\n")
+# file.close()     
 
 
 # PART 1 -- Sneak Peek
@@ -24,7 +24,7 @@ file.close()
 #     print(i + 1, "->", lines[i].strip())
 # print()
 
-# # PART 3 -- Filter Lines
+# PART 3 -- Filter Lines
 # word = input("Skip lines starting with: ")
 # file = open("class-notes.txt", "r")
 # for line in file:

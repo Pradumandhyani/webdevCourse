@@ -4,7 +4,6 @@ number = int(input("Enter your number: "))
 # Store the original number for comparison later
 original_number = number
 reversed_number = 0
-
 # Reverse the number
 while number > 0:
     digit = number % 10
