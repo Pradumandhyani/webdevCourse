@@ -15,3 +15,7 @@ num = int(input("Enter a number"))
 print("Following are the prime numbers smaller")
 print("than or equal to", num)
 SieveOfEratosthenes(num)
+# num=6
+
+4=False
+6=False

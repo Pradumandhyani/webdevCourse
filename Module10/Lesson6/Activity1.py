@@ -1,22 +1,27 @@
 # Program to check if given number is prime or not
 
-from math import sqrt 
+num=int(input("enter the number"))
 
-number = int(input("Enter your number : "))
-print("\n")
+# 10
+# 2,3,5,7,
 
-# If given number is greater than 1
-if number > 1:
- 
-    # check if number is divisible from 2 to number/2
-    for i in range(2, int(sqrt(number))+1):
-        
-        # if divisible by any number it is a non prime number
-        if (number % i) == 0:
-            print(number, "is not a prime number")
+# isprime=True
+# for i in range(2,num):
+#     if num%i==0:
+#         print("number is not a prime number")
+#         isprime=False
+#         break
+
+# if isprime==True:
+#     print("numer is a prime number")
+
+for i in range(2,num):
+    isprime=True
+    for j in range(2,i):
+        if i%j==0:
+            isprime=False
             break
-    else:
-        print(number, "is a prime number")
- 
-else:
-    print(number, "is not a prime number")
+    if isprime==True:
+        print(i)
+
+# TC=O(n2)

@@ -1,6 +1,29 @@
 # BIT EXPLORER
 # Topics: Bits & Binary | AND & OR | NOT & XOR | Shifts | Odd/Even | Count Bits
 
+# 0->False
+# 1->True
+
+# N   M   OR  AND  XOR
+# 0   1   1   0     1   
+# 1   0   1   0     1
+# 1   1   1   1     0 
+# 0   0   0   0     0
+
+# 0->1
+# 10->2
+# 11->3
+# 100->4
+# 101->5
+# 110->6
+# 111->7
+# 1000->8
+# 1001->9
+# 1010->10
+# 1011->11
+# 1100->12
+
+
 a = 10   # binary: 1010
 b = 6    # binary: 0110
 
@@ -19,7 +42,7 @@ print("OR   a | b =", a | b,      "->", bits(a | b))    # either 1 = 1
 print()
 
 # PART 3: NOT and XOR
-print("NOT  ~a    =", ~a & 0xFF,  "->", bits(~a, 8))    # flip all bits
+print("NOT  ~a    =", ~a ,  "->", bits(~a))    # flip all bits
 print("XOR  a ^ b =", a ^ b,      "->", bits(a ^ b))    # different = 1
 print()
 

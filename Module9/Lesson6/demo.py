@@ -9,6 +9,16 @@ root.geometry("400x400")
 root.configure(bg="light grey")
 
 # Function to calculate notes
+
+# amount=5900
+# note2000=5900//2000=2
+# amount=5900%2000=1900
+# note500=amount//500=1900//500=3
+# amount=1900%500=400
+# note100=400//100=4
+
+
+
 def calculator():
     try:
         amount = int(entry.get())

@@ -55,12 +55,18 @@ def topwin():
     t2 = Entry(top)
     t3 = Entry(top)
 
+# 4700-4000=700
+# note2000=2
+# amount=700
+# note500=1
+# amount=200
+# note100=2
     def calculator():
         try:
             global amount
             amount = int(entry.get())
             note2000 = amount // 2000
-            amount %= 2000
+            amount = amount%2000
             note500 = amount // 500
             amount %= 500
             note100 = amount // 100
