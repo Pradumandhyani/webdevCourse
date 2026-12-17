@@ -21,10 +21,10 @@ n = 12   # binary: 1100
 # 00000
 # PART 2: Power of 2 Check
 # print("Power of 2 check:")
-# for x in [1, 4, 6, 16, 18, 64]:
-#     result = x > 0 and (x & (x - 1)) == 0   # True if only one bit is set
-#     print(" ", x, "->", bin(x), "->", result)
-# print()
+for x in [1, 4, 6, 16, 18, 64]:
+    result = x > 0 and (x & (x - 1)) == 0   # True if only one bit is set
+    print(" ", x, "->", bin(x), "->", result)
+print()
 # 1000
 
 # 16
@@ -52,20 +52,20 @@ n = 12   # binary: 1100
 #     print(" ", x, "->", pow4(x))
 # print()
 
-# # PART 4: Power of 8 Check
-# def pow8(n):
-#     if n <= 0 or n & (n - 1) != 0:   # must be a power of 2 first
-#         return False
-#     count = 0
-#     while n > 1:
-#         n = n >> 1   # right-shift: move one bit to the right
-#         count = count + 1
-#     return count % 3 == 0   # power of 8 means the bit position is divisible by 3
+# PART 4: Power of 8 Check
+def pow8(n):
+    if n <= 0 or n & (n - 1) != 0:   # must be a power of 2 first
+        return False
+    count = 0
+    while n > 1:
+        n = n >> 1   # right-shift: move one bit to the right
+        count = count + 1
+    return count % 3 == 0   # power of 8 means the bit position is divisible by 3
 
-# print("Power of 8 check:")
-# for x in [1, 8, 16, 64, 32, 512]:
-#     print(" ", x, "->", pow8(x))
-# print()
+print("Power of 8 check:")
+for x in [1, 8, 16, 64, 32, 512]:
+    print(" ", x, "->", pow8(x))
+print()
 
 # PART 5: Binary Exponentiation
 # 6,3

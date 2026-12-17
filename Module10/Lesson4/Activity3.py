@@ -22,3 +22,16 @@ roman = input("Input roman numeral : ")
  
 # Print the integer
 print("Integer equivalent : ",romanToInt(roman))
+# "XLXIIV"
+# roman['X']=10
+# roman['l']=50
+# result=-10+50
+
+
+
+
+
+# XIV
+# 10-1+5=14
+# XLXIIV
+# -10+50+10+1-1+5=55

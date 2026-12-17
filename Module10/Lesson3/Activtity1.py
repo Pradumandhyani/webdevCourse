@@ -57,6 +57,15 @@ n, target = len(scores), 98
 
 # newmid=0
 # value=72
+# target=41
+# # scores = [12, 25, 33, 41, 50, 67, 72, 85, 91, 98,101]
+# mididx=5
+# low=0
+# hi=4
+# mid=2
+# low=3
+# hi=4
+
 
 lo, hi, steps = 0, n - 1, 0
 while lo <= hi:

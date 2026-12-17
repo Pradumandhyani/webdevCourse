@@ -1,11 +1,10 @@
 # To find factors of user input
  
 
+n=15
  
-# Taking input from the user
-number = int(input("Enter your number to find it's factors: "))
- 
-for i in range(1, number + 1):
-       if number % i == 0:
+for i in range(1,n+1):
+       if n % i == 0:
            print(i)
 
+# 12=1,2,3,4,6,12
